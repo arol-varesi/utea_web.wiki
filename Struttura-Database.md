@@ -1,4 +1,4 @@
-# **App Core**
+# **App "Core"**
 All'interno dell'app "Core" sono definiti i modelli di dato utilizzati trasversalmente da tutte le App
 
 ## **Tabella "Lingua"**
